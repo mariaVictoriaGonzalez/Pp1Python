@@ -25,7 +25,7 @@ INT_POSITIVO = Annotated[int, Field(gt=0)]
 
 
 class LibroSchema(BaseModel):
-    id: Annotated[int, Field(gt=0)]
+    id: INT_POSITIVO
     nombre: STR_CORTO
     precio: PRECIO
     activo: BOOL_ACTIVO = True
@@ -52,19 +52,54 @@ libros = [
         "precio": 45000,
         "activo": True,
     },
-    {"id": 3, "nombre": "Cien años de soledad", "precio": 28000, "activo": True},
-    {"id": 4, "nombre": "Don Quijote de la Mancha", "precio": 35000, "activo": True},
-    {"id": 5, "nombre": "Orgullo y prejuicio", "precio": 22000, "activo": True},
+    {
+        "id": 3,
+        "nombre": "Cien años de soledad",
+        "precio": 28000,
+        "activo": True,
+    },
+    {
+        "id": 4,
+        "nombre": "Don Quijote de la Mancha",
+        "precio": 35000,
+        "activo": True,
+    },
+    {
+        "id": 5,
+        "nombre": "Orgullo y prejuicio",
+        "precio": 22000,
+        "activo": True,
+    },
     {
         "id": 6,
         "nombre": "Crónica de una muerte anunciada",
         "precio": 25000,
         "activo": True,
     },
-    {"id": 7, "nombre": "1984", "precio": 27000, "activo": True},
-    {"id": 8, "nombre": "Fahrenheit 451", "precio": 26000, "activo": True},
-    {"id": 9, "nombre": "El código Da Vinci", "precio": 32000, "activo": False},
-    {"id": 10, "nombre": "Los juegos del hambre", "precio": 29000, "activo": True},
+    {
+        "id": 7,
+        "nombre": "1984",
+        "precio": 27000,
+        "activo": True,
+    },
+    {
+        "id": 8,
+        "nombre": "Fahrenheit 451",
+        "precio": 26000,
+        "activo": True,
+    },
+    {
+        "id": 9,
+        "nombre": "El código Da Vinci",
+        "precio": 32000,
+        "activo": False,
+    },
+    {
+        "id": 10,
+        "nombre": "Los juegos del hambre",
+        "precio": 29000,
+        "activo": True,
+    },
 ]
 
 
